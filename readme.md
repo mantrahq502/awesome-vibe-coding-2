@@ -86,6 +86,7 @@ This list focuses on tools and workflows where AI plays a central role in the de
 ## Desktop & Local Apps
 
 * [Dyad](https://www.dyad.sh/) — A lightweight, local platform for creating AI-driven apps without depending on the cloud.
+* [Mantra](https://mantra.gonewx.com/) — Session replay for AI coding tools. Records conversations, terminal I/O, and code changes from Claude Code, Cursor, Codex, and Gemini CLI.
 
 ---
 
